@@ -1,0 +1,98 @@
+2026-07-13 11:01:31 INFO  Utils:112 - [TestNG] Running:
+  D:\JavaEclipse\selenium web driver\tutorialninja\master.xml
+
+2026-07-13 11:10:27 INFO  Utils:112 - [TestNG] Running:
+  D:\JavaEclipse\selenium web driver\tutorialninja\master.xml
+
+2026-07-13 11:10:31 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 11:10:31 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 11:10:32 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 11:10:32 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 11:10:33 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 11:10:33 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 11:10:33 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 11:10:36 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 11:10:37 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 11:17:08 INFO  Utils:112 - [TestNG] Running:
+  D:\JavaEclipse\selenium web driver\tutorialninja\master.xml
+
+2026-07-13 11:17:12 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 11:17:12 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 11:17:13 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 11:17:13 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 11:17:14 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 11:17:25 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 11:17:27 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 11:17:29 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 11:18:58 INFO  Utils:112 - [TestNG] Running:
+  D:\JavaEclipse\selenium web driver\tutorialninja\master.xml
+
+2026-07-13 11:19:03 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 11:19:04 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 11:19:04 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 11:19:04 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 11:19:07 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 11:19:07 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 11:19:07 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 11:19:10 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 11:19:12 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 11:19:32 INFO  Utils:112 - [TestNG] Running:
+  D:\JavaEclipse\selenium web driver\tutorialninja\master.xml
+
+2026-07-13 11:19:35 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 11:19:35 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 11:19:35 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 11:19:35 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 11:19:38 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 11:19:38 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 11:19:38 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 11:19:41 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 11:19:42 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 14:22:45 INFO  Utils:112 - [TestNG] Running:
+  D:\JavaEclipse\selenium web driver\tutorialninja\grid-docker.xml
+
+2026-07-13 14:22:54 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 14:22:55 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 14:22:56 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 14:22:56 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 14:22:58 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 14:22:58 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 14:22:58 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 14:23:01 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 14:23:03 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 14:23:17 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 14:23:18 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 14:23:20 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 14:23:20 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 14:23:25 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 14:23:25 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 14:23:25 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 14:23:32 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 14:23:35 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 17:20:40 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 17:20:40 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 17:20:41 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 17:20:41 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 17:20:44 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 17:20:44 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 17:20:44 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 17:20:52 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 17:20:54 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 17:22:31 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 17:22:31 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 17:22:32 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 17:22:32 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 17:22:35 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 17:22:35 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 17:22:35 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 17:22:39 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 17:22:41 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-07-13 17:30:54 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-07-13 17:30:54 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-07-13 17:30:55 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-07-13 17:30:55 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-07-13 17:30:57 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-07-13 17:30:57 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-07-13 17:30:57 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-07-13 17:31:01 INFO  TC002_LoginTest:16 - ****** Starting TC_002_LoginTest *****
+2026-07-13 17:31:02 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
